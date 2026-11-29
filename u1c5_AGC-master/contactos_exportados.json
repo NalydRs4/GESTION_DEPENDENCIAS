@@ -1,0 +1,37 @@
+[
+  {
+    "nombre": "Andrés Paredes",
+    "telefono": "099-123-4567",
+    "email": "andres.paredes@outlook.com",
+    "categoria": "Trabajo",
+    "favorito": true
+  },
+  {
+    "nombre": "Valentina Castro",
+    "telefono": "096-789-0123",
+    "email": "vcastro.diseno@gmail.com",
+    "categoria": "Amigos",
+    "favorito": true
+  },
+  {
+    "nombre": "Mateo Villalobos",
+    "telefono": "095-321-9876",
+    "email": "mvillalobos@dominio.org",
+    "categoria": "Familia",
+    "favorito": false
+  },
+  {
+    "nombre": "Camila Delgado",
+    "telefono": "098-654-3210",
+    "email": "camila.delgado@hotmail.com",
+    "categoria": "Trabajo",
+    "favorito": false
+  },
+  {
+    "nombre": "Sebastián Narváez",
+    "telefono": "097-112-2334",
+    "email": "snarvaez@gmail.com",
+    "categoria": "Amigos",
+    "favorito": false
+  }
+]
